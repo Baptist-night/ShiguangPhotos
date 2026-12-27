@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Original petal mark: eight rounded petals around a center dot. -->
+    <group android:pivotX="54" android:pivotY="54">
+        <path android:fillColor="#F5A623" android:pathData="M54,18 a10,16 0 1,1 0.1,0 z"/>
+        <path android:fillColor="#F8E71C" android:pathData="M79,29 a16,10 45 1,1 0.1,0 z"/>
+        <path android:fillColor="#7ED321" android:pathData="M90,54 a10,16 90 1,1 0.1,0 z"/>
+        <path android:fillColor="#50C8C8" android:pathData="M79,79 a16,10 135 1,1 0.1,0 z"/>
+        <path android:fillColor="#4A90E2" android:pathData="M54,90 a10,16 0 1,1 0.1,0 z"/>
+        <path android:fillColor="#9013FE" android:pathData="M29,79 a16,10 45 1,1 0.1,0 z"/>
+        <path android:fillColor="#D0021B" android:pathData="M18,54 a10,16 90 1,1 0.1,0 z"/>
+        <path android:fillColor="#F57C00" android:pathData="M29,29 a16,10 135 1,1 0.1,0 z"/>
+        <path android:fillColor="#FFFFFF" android:pathData="M54,46 a8,8 0 1,1 0.1,0 z"/>
+    </group>
+</vector>
